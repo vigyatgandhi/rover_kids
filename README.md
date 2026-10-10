@@ -17,6 +17,7 @@ A Bluetooth-controlled robot car for kids. Drive it with a game controller or a 
 - Two NeoPixel LEDs — GP18
 - Buzzer — GP22
 - Two buttons — GP20 (connect) · GP21 (motor test)
+- CYTRON ROBO PICO
 
 ## Controllers
 
